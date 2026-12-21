@@ -1,0 +1,862 @@
+{
+  "meta": {
+    "title": "音乐源收藏库",
+    "subtitle": "musicdl × 洛雪音乐（LX Music）",
+    "description": "围绕 musicdl 与洛雪音乐的 GitHub 项目收藏，分类、标签与搜索。",
+    "repo": "geschirr92/music-source-collection",
+    "homepage": "https://geschirr92.github.io/music-source-collection/",
+    "updatedAt": "2026-12-22",
+    "updateNote": "星标、Fork 与最近更新时间由 GitHub Actions 每周刷新"
+  },
+  "categories": [
+    {
+      "id": "musicdl",
+      "name": "musicdl 生态",
+      "description": "CharlesPikachu/musicdl 本体，以及围绕它的客户端、下载器和 API 项目。"
+    },
+    {
+      "id": "sources",
+      "name": "洛雪音源脚本",
+      "description": "可直接导入或经集合站点选择的 LX Music 自定义音源脚本。"
+    },
+    {
+      "id": "server",
+      "name": "桥接与自建服务",
+      "description": "把音源解析、同步服务、Web 播放器组合起来的后端和自建项目。"
+    },
+    {
+      "id": "clients",
+      "name": "播放器与客户端",
+      "description": "洛雪官方客户端及集成洛雪音源的社区播放器。"
+    },
+    {
+      "id": "docs",
+      "name": "文档与参考",
+      "description": "自定义源开发、官方说明等参考资料。"
+    }
+  ],
+  "projects": [
+    {
+      "repo": "CharlesPikachu/musicdl",
+      "name": "musicdl",
+      "category": "musicdl",
+      "description": "纯 Python 的多平台音乐搜索与下载引擎，支持数十个音乐/有声读物平台，可作为命令行、Python 库或网页后端。",
+      "tags": [
+        "Python",
+        "多平台",
+        "搜索",
+        "下载",
+        "CLI",
+        "musicdl"
+      ],
+      "featured": true,
+      "badges": [
+        "核心"
+      ],
+      "note": "本收藏库的根项目；落雪音源可以通过桥接服务使用它。",
+      "homepage": "https://musicdl.readthedocs.io/",
+      "url": "https://github.com/CharlesPikachu/musicdl",
+      "stars": 9820,
+      "forks": 1148,
+      "language": "Python",
+      "license": "PolyForm Noncommercial 1.0.0",
+      "pushedAt": "2026-11-19T18:27:28Z",
+      "archived": false
+    },
+    {
+      "repo": "CharlesPikachu/musicsquare",
+      "name": "MusicSquare",
+      "category": "musicdl",
+      "description": "musicdl 作者的纯静态网页音乐搜索、播放和下载示例，打开浏览器即可体验。",
+      "tags": [
+        "Web",
+        "搜索",
+        "在线播放",
+        "下载",
+        "musicdl"
+      ],
+      "featured": true,
+      "badges": [],
+      "note": "不想安装 Python 的话，可以先打开主页里的网页版体验搜索与播放。",
+      "homepage": "https://charlespikachu.github.io/musicsquare/",
+      "url": "https://github.com/CharlesPikachu/musicsquare",
+      "stars": 1028,
+      "forks": 175,
+      "language": "HTML",
+      "license": "Apache-2.0",
+      "pushedAt": "2026-08-21T17:48:00Z",
+      "archived": false
+    },
+    {
+      "repo": "LiuKay/musicdl-soundtrack",
+      "name": "Soundtrack",
+      "category": "musicdl",
+      "description": "基于 musicdl 的“声轨”播放器，提供浏览器和 macOS / Windows 桌面端，支持多来源比较、试听、歌词和下载。",
+      "tags": [
+        "Python",
+        "Web",
+        "桌面",
+        "播放器",
+        "下载",
+        "musicdl"
+      ],
+      "featured": false,
+      "badges": [],
+      "note": "想要图形界面又不想自己写命令，可以先试这个。",
+      "homepage": "https://liukay.github.io/musicdl-soundtrack/",
+      "url": "https://github.com/LiuKay/musicdl-soundtrack",
+      "stars": 84,
+      "forks": 9,
+      "language": "JavaScript",
+      "license": "MIT",
+      "pushedAt": "2026-12-16T12:49:48Z",
+      "archived": false
+    },
+    {
+      "repo": "MorseWayne/musicdl-gui",
+      "name": "MusicdlGUI",
+      "category": "musicdl",
+      "description": "基于 musicdl 与 PyQt5 的桌面音乐搜索、下载工具，支持多来源搜索、批量下载和格式转换。",
+      "tags": [
+        "Python",
+        "桌面",
+        "PyQt5",
+        "搜索",
+        "下载",
+        "musicdl"
+      ],
+      "featured": false,
+      "badges": [],
+      "note": "适合当纯下载器使用，批量勾选后保存为原格式、MP3 或 WAV。",
+      "homepage": null,
+      "url": "https://github.com/MorseWayne/musicdl-gui",
+      "stars": 28,
+      "forks": 3,
+      "language": "Python",
+      "license": "MIT",
+      "pushedAt": "2026-10-22T08:02:24Z",
+      "archived": false
+    },
+    {
+      "repo": "hellowzsg/musicdl_panel",
+      "name": "MusicDL Panel",
+      "category": "musicdl",
+      "description": "把 musicdl 封装成 Web 面板和 RESTful API 的项目，支持多源聚合搜索、歌单解析、下载任务和 Docker 部署。",
+      "tags": [
+        "Vue",
+        "Python",
+        "Web",
+        "API",
+        "Docker",
+        "musicdl"
+      ],
+      "featured": false,
+      "badges": [],
+      "note": "想把 musicdl 变成自己的音乐 API 服务，可以参考它的接口设计。",
+      "homepage": null,
+      "url": "https://github.com/hellowzsg/musicdl_panel",
+      "stars": 6,
+      "forks": 0,
+      "language": "Vue",
+      "license": "未声明",
+      "pushedAt": "2026-03-27T02:15:24Z",
+      "archived": false
+    },
+    {
+      "repo": "BoXueDuoCai/MusicDG",
+      "name": "MusicDG",
+      "category": "musicdl",
+      "description": "基于 musicdl 的聚合音乐播放器，聚合 57 个音源，支持流式搜索、即点即播、下载和本地歌单。",
+      "tags": [
+        "JavaScript",
+        "Web",
+        "桌面",
+        "播放器",
+        "musicdl"
+      ],
+      "featured": false,
+      "badges": [],
+      "note": "较新的 musicdl 界面项目，建议先按实际可用性试用。",
+      "homepage": "https://boxueduocai.github.io/MusicDG/",
+      "url": "https://github.com/BoXueDuoCai/MusicDG",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "license": "PolyForm Noncommercial 1.0.0",
+      "pushedAt": "2026-12-13T10:18:36Z",
+      "archived": false
+    },
+    {
+      "repo": "lyswhut/lx-music-source",
+      "name": "lx-music-source",
+      "category": "sources",
+      "description": "洛雪音乐官方提供的自定义源脚本示例，展示事件、音质和 musicUrl 接口的基本结构。",
+      "tags": [
+        "JavaScript",
+        "音源脚本",
+        "模板",
+        "musicUrl",
+        "洛雪"
+      ],
+      "featured": false,
+      "badges": [
+        "官方",
+        "开发模板"
+      ],
+      "note": "想自己写音源，可以从这个模板开始；它本身不是一条现成可播放的音源。",
+      "homepage": null,
+      "url": "https://github.com/lyswhut/lx-music-source",
+      "stars": 409,
+      "forks": 72,
+      "language": "JavaScript",
+      "license": "MIT",
+      "pushedAt": "2024-06-12T13:51:47Z",
+      "archived": false
+    },
+    {
+      "repo": "pdone/lx-music-source",
+      "name": "lx-music-source",
+      "category": "sources",
+      "description": "洛雪音乐源集合，提供多个现成音源的 JS 链接和网页导入入口。",
+      "tags": [
+        "JavaScript",
+        "音源集合",
+        "在线导入",
+        "洛雪"
+      ],
+      "featured": true,
+      "badges": [],
+      "note": "最省事的入门来源之一；集合中各条音源的可用性会随时间变化。",
+      "homepage": "https://lx-ms.pages.dev",
+      "url": "https://github.com/pdone/lx-music-source",
+      "stars": 13578,
+      "forks": 1064,
+      "language": "JavaScript",
+      "license": "未声明",
+      "pushedAt": "2026-12-21T17:07:39Z",
+      "archived": false
+    },
+    {
+      "repo": "Huibq/keep-alive",
+      "name": "keep-alive",
+      "category": "sources",
+      "description": "洛雪音乐与 MusicFree 的聚合音源项目，README 里同时给出导入说明和使用注意事项。",
+      "tags": [
+        "JavaScript",
+        "音源集合",
+        "洛雪",
+        "MusicFree"
+      ],
+      "featured": true,
+      "badges": [],
+      "note": "作者要求不要频繁切歌或批量下载，使用前先看 README 的限流提醒。",
+      "homepage": null,
+      "url": "https://github.com/Huibq/keep-alive",
+      "stars": 8004,
+      "forks": 415,
+      "language": "JavaScript",
+      "license": "未声明",
+      "pushedAt": "2026-01-21T15:25:14Z",
+      "archived": false
+    },
+    {
+      "repo": "guoyue2010/lxmusic-",
+      "name": "lxmusic-",
+      "category": "sources",
+      "description": "持续更新洛雪 / 澜音音源的发布仓库，配套站点和下载页面。",
+      "tags": [
+        "JavaScript",
+        "音源发布",
+        "洛雪",
+        "澜音"
+      ],
+      "featured": true,
+      "badges": [],
+      "note": "先看 Releases 或站点说明，选择与当前客户端版本匹配的音源。",
+      "homepage": "https://yy.guoyue2010.com",
+      "url": "https://github.com/guoyue2010/lxmusic-",
+      "stars": 7746,
+      "forks": 375,
+      "language": "JavaScript",
+      "license": "Apache-2.0",
+      "pushedAt": "2026-12-20T13:05:00Z",
+      "archived": false
+    },
+    {
+      "repo": "Macrohard0001/lx-ikun-music-sources",
+      "name": "lx-ikun-music-sources",
+      "category": "sources",
+      "description": "LX Music 与 IKUN Music 音源收集仓库。",
+      "tags": [
+        "JavaScript",
+        "音源集合",
+        "洛雪",
+        "IKUN"
+      ],
+      "featured": false,
+      "badges": [],
+      "note": "仓库说明较少，导入前确认文件来源和适用版本。",
+      "homepage": null,
+      "url": "https://github.com/Macrohard0001/lx-ikun-music-sources",
+      "stars": 3179,
+      "forks": 389,
+      "language": "JavaScript",
+      "license": "未声明",
+      "pushedAt": "2026-12-05T10:49:24Z",
+      "archived": false
+    },
+    {
+      "repo": "xzh767/lxmusic-source-all",
+      "name": "lxmusic-source-all",
+      "category": "sources",
+      "description": "洛雪音源汇总仓库，整理多个社区音源并接受社区提交。",
+      "tags": [
+        "JavaScript",
+        "音源集合",
+        "洛雪",
+        "汇总"
+      ],
+      "featured": false,
+      "badges": [],
+      "note": "内容来自开放网络，建议自己测试可用性。",
+      "homepage": null,
+      "url": "https://github.com/xzh767/lxmusic-source-all",
+      "stars": 521,
+      "forks": 54,
+      "language": "JavaScript",
+      "license": "MIT",
+      "pushedAt": "2026-12-21T15:00:48Z",
+      "archived": false
+    },
+    {
+      "repo": "ZxwyWebSite/lx-source",
+      "name": "lx-source",
+      "category": "sources",
+      "description": "洛雪音乐自定义解析源，提供可自建、本地部署的解析方案。",
+      "tags": [
+        "Go",
+        "解析服务",
+        "自建",
+        "洛雪"
+      ],
+      "featured": false,
+      "badges": [],
+      "note": "作者建议只做本地部署；项目更新较早（2024 年），更适合有部署经验的人。",
+      "homepage": null,
+      "url": "https://github.com/ZxwyWebSite/lx-source",
+      "stars": 692,
+      "forks": 88,
+      "language": "Go",
+      "license": "MIT",
+      "pushedAt": "2024-06-22T15:51:43Z",
+      "archived": true
+    },
+    {
+      "repo": "skxingyu/lx_music-",
+      "name": "lx_music-",
+      "category": "sources",
+      "description": "洛雪音乐音源整合仓库，以 zip 音源包和本地导入说明为主。",
+      "tags": [
+        "JavaScript",
+        "音源集合",
+        "本地导入",
+        "洛雪"
+      ],
+      "featured": false,
+      "badges": [],
+      "note": "按 README 下载最新 zip，选里面的 JS 文件在 LX Music 本地导入。",
+      "homepage": null,
+      "url": "https://github.com/skxingyu/lx_music-",
+      "stars": 519,
+      "forks": 41,
+      "language": null,
+      "license": "未声明",
+      "pushedAt": "2026-11-26T00:35:40Z",
+      "archived": false
+    },
+    {
+      "repo": "cdyUuu/lx-music-xinghai-source",
+      "name": "lx-music-xinghai-source",
+      "category": "sources",
+      "description": "星海音乐源，聚合公开接口的 LX Music 自定义音源，支持五大平台和多档音质。",
+      "tags": [
+        "JavaScript",
+        "音源脚本",
+        "多平台",
+        "洛雪"
+      ],
+      "featured": false,
+      "badges": [],
+      "note": "部分平台有额外依赖或配置要求，先读 README。",
+      "homepage": null,
+      "url": "https://github.com/cdyUuu/lx-music-xinghai-source",
+      "stars": 377,
+      "forks": 20,
+      "language": "JavaScript",
+      "license": "未声明",
+      "pushedAt": "2026-12-13T11:57:30Z",
+      "archived": false
+    },
+    {
+      "repo": "wzh15802/lxmusic",
+      "name": "lxmusic",
+      "category": "sources",
+      "description": "洛雪音乐在线音源导航，同时整理 MusicFree 音源。",
+      "tags": [
+        "JavaScript",
+        "音源集合",
+        "洛雪",
+        "MusicFree"
+      ],
+      "featured": false,
+      "badges": [],
+      "note": "同时覆盖洛雪和 MusicFree，两套客户端可按需取用。",
+      "homepage": "https://music.imwzh.com",
+      "url": "https://github.com/wzh15802/lxmusic",
+      "stars": 1093,
+      "forks": 104,
+      "language": "JavaScript",
+      "license": "未声明",
+      "pushedAt": "2026-12-16T01:47:45Z",
+      "archived": false
+    },
+    {
+      "repo": "liuyunss/LX-source",
+      "name": "LX-source",
+      "category": "sources",
+      "description": "洛雪音乐播放源集合，带有音源自动检测工作流和在线导入地址。",
+      "tags": [
+        "JavaScript",
+        "音源集合",
+        "在线导入",
+        "洛雪"
+      ],
+      "featured": false,
+      "badges": [],
+      "note": "README 直接给出在线导入地址，并且有音源检查工作流。",
+      "homepage": null,
+      "url": "https://github.com/liuyunss/LX-source",
+      "stars": 199,
+      "forks": 22,
+      "language": "JavaScript",
+      "license": "未声明",
+      "pushedAt": "2026-12-21T08:19:54Z",
+      "archived": false
+    },
+    {
+      "repo": "haonanren118/jiexiang-Music-Source",
+      "name": "jiexiang-Music-Source",
+      "category": "sources",
+      "description": "杰翔音乐源，为 LX Music 打造的多平台聚合自定义音源，包含较多后端线路。",
+      "tags": [
+        "JavaScript",
+        "音源脚本",
+        "多平台",
+        "洛雪"
+      ],
+      "featured": false,
+      "badges": [],
+      "note": "基于墨澜音乐源二次开发；后端接口可用性以实际为准。",
+      "homepage": null,
+      "url": "https://github.com/haonanren118/jiexiang-Music-Source",
+      "stars": 73,
+      "forks": 7,
+      "language": "JavaScript",
+      "license": "MIT",
+      "pushedAt": "2026-12-02T11:29:50Z",
+      "archived": false
+    },
+    {
+      "repo": "kaiwer1/lx-music-hub",
+      "name": "lx-music-hub",
+      "category": "server",
+      "description": "把 LX Music 同步服务端和 musicdl 聚合引擎放进同一个 Docker Compose 的项目，并提供落雪音源 JS。",
+      "tags": [
+        "Python",
+        "Docker",
+        "musicdl",
+        "同步服务",
+        "Web",
+        "洛雪"
+      ],
+      "featured": false,
+      "badges": [
+        "本库采用"
+      ],
+      "note": "我们给你的 musicdl 落雪音源就是采用这个项目的 musicdl 后端和脚本。",
+      "homepage": null,
+      "url": "https://github.com/kaiwer1/lx-music-hub",
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "license": "MIT",
+      "pushedAt": "2026-12-09T00:50:54Z",
+      "archived": false
+    },
+    {
+      "repo": "XCQ0607/lxserver",
+      "name": "lxserver",
+      "category": "server",
+      "description": "LX Music 数据同步服务端，同时提供部分 Web 播放器功能。",
+      "tags": [
+        "JavaScript",
+        "同步服务",
+        "Web",
+        "自建",
+        "Docker",
+        "洛雪"
+      ],
+      "featured": true,
+      "badges": [],
+      "note": "要同步歌单并在浏览器里听歌时，可以把它当作自建入口。",
+      "homepage": "https://xcq0607.github.io/lxserver/",
+      "url": "https://github.com/XCQ0607/lxserver",
+      "stars": 1143,
+      "forks": 297,
+      "language": "JavaScript",
+      "license": "Apache-2.0",
+      "pushedAt": "2026-12-18T11:50:13Z",
+      "archived": false
+    },
+    {
+      "repo": "lyswhut/lx-music-sync-server",
+      "name": "lx-music-sync-server",
+      "category": "server",
+      "description": "LX Music 官方数据同步服务，运行在 Node.js 上。",
+      "tags": [
+        "TypeScript",
+        "Node.js",
+        "同步服务",
+        "自建",
+        "洛雪"
+      ],
+      "featured": true,
+      "badges": [
+        "官方"
+      ],
+      "note": "只需要官方歌单同步时，优先选官方仓库。",
+      "homepage": null,
+      "url": "https://github.com/lyswhut/lx-music-sync-server",
+      "stars": 884,
+      "forks": 287,
+      "language": "TypeScript",
+      "license": "Apache-2.0",
+      "pushedAt": "2025-09-08T01:14:00Z",
+      "archived": false
+    },
+    {
+      "repo": "MeoProject/lx-music-api-server",
+      "name": "lx-music-api-server",
+      "category": "server",
+      "description": "适用于 LX Music 的解析接口服务器（Python），可获取多平台音乐链接、详情和歌词。",
+      "tags": [
+        "Python",
+        "解析服务",
+        "多平台",
+        "Redis",
+        "洛雪"
+      ],
+      "featured": true,
+      "badges": [],
+      "note": "需要 Redis 和 Python 环境；它主要提供解析 API，不是直接的音源脚本。",
+      "homepage": null,
+      "url": "https://github.com/MeoProject/lx-music-api-server",
+      "stars": 846,
+      "forks": 176,
+      "language": "Python",
+      "license": "MIT",
+      "pushedAt": "2026-11-30T23:14:47Z",
+      "archived": false
+    },
+    {
+      "repo": "WorkerHub/lx-music-server",
+      "name": "lx-music-server",
+      "category": "server",
+      "description": "LX Music 同步服务的 Cloudflare Workers 版本，用 Durable Objects 提供无服务器 WebSocket 同步。",
+      "tags": [
+        "TypeScript",
+        "Cloudflare Workers",
+        "同步服务",
+        "无服务器",
+        "洛雪"
+      ],
+      "featured": false,
+      "badges": [],
+      "note": "不想自己维护服务器、并且有 Cloudflare 账号时可用。",
+      "homepage": null,
+      "url": "https://github.com/WorkerHub/lx-music-server",
+      "stars": 27,
+      "forks": 43,
+      "language": "TypeScript",
+      "license": "未声明",
+      "pushedAt": "2026-12-19T18:56:36Z",
+      "archived": false
+    },
+    {
+      "repo": "redcatH/HollyMusic",
+      "name": "HollyMusic",
+      "category": "server",
+      "description": "面向个人和家庭的自建音乐服务器，支持 Subsonic 和洛雪音源，可多用户共享。",
+      "tags": [
+        "TypeScript",
+        "自建",
+        "Docker",
+        "Subsonic",
+        "洛雪"
+      ],
+      "featured": false,
+      "badges": [],
+      "note": "本身不内置可播放音源，需要管理员启用兼容的 LX 音源脚本。",
+      "homepage": null,
+      "url": "https://github.com/redcatH/HollyMusic",
+      "stars": 75,
+      "forks": 13,
+      "language": "TypeScript",
+      "license": "MIT",
+      "pushedAt": "2026-12-16T15:57:35Z",
+      "archived": false
+    },
+    {
+      "repo": "fightroad/MusicDL",
+      "name": "MusicDL",
+      "category": "server",
+      "description": "用洛雪自定义音源做搜索、试听和下载的本地 Web 工具，可把歌曲保存到自己的媒体库。",
+      "tags": [
+        "JavaScript",
+        "Web",
+        "自建",
+        "下载",
+        "洛雪"
+      ],
+      "featured": false,
+      "badges": [],
+      "note": "它叫 MusicDL，但不是 CharlesPikachu/musicdl；它消费的是 LX 音源脚本。",
+      "homepage": null,
+      "url": "https://github.com/fightroad/MusicDL",
+      "stars": 15,
+      "forks": 2,
+      "language": "JavaScript",
+      "license": "未声明",
+      "pushedAt": "2026-11-13T07:58:23Z",
+      "archived": false
+    },
+    {
+      "repo": "haonanren118/fnos_music_ext",
+      "name": "fnos_music_ext",
+      "category": "server",
+      "description": "飞牛 fnOS 音乐应用的无侵入扩展，把网易云、洛雪和 musicdl 三种音源聚合进官方音乐应用。",
+      "tags": [
+        "Python",
+        "Docker",
+        "NAS",
+        "洛雪",
+        "musicdl"
+      ],
+      "featured": false,
+      "badges": [],
+      "note": "适合飞牛 NAS 用户，把三种音源接到系统自带音乐服务里。",
+      "homepage": "https://haonanren118.github.io/fnos_music_ext/",
+      "url": "https://github.com/haonanren118/fnos_music_ext",
+      "stars": 80,
+      "forks": 7,
+      "language": "Python",
+      "license": "MIT",
+      "pushedAt": "2026-12-09T12:04:08Z",
+      "archived": false
+    },
+    {
+      "repo": "lyswhut/lx-music-desktop",
+      "name": "lx-music-desktop",
+      "category": "clients",
+      "description": "洛雪音乐官方桌面版（Electron）；本身不再内置在线音源，需要导入自定义源。",
+      "tags": [
+        "TypeScript",
+        "Electron",
+        "播放器",
+        "桌面",
+        "洛雪"
+      ],
+      "featured": true,
+      "badges": [
+        "官方"
+      ],
+      "note": "Windows、macOS、Linux 都能用；在线播放前请先导入自定义源。",
+      "homepage": "https://lyswhut.github.io/lx-music-doc/",
+      "url": "https://github.com/lyswhut/lx-music-desktop",
+      "stars": 56610,
+      "forks": 7224,
+      "language": "TypeScript",
+      "license": "Apache-2.0",
+      "pushedAt": "2026-12-12T06:35:41Z",
+      "archived": false
+    },
+    {
+      "repo": "lyswhut/lx-music-mobile",
+      "name": "lx-music-mobile",
+      "category": "clients",
+      "description": "洛雪音乐官方手机版（React Native），支持导入自定义音源。",
+      "tags": [
+        "TypeScript",
+        "Android",
+        "播放器",
+        "手机",
+        "洛雪"
+      ],
+      "featured": true,
+      "badges": [
+        "官方"
+      ],
+      "note": "你手机上装的 LX Music 就是这个项目的移动版；自定义源需要单独导入。",
+      "homepage": "https://lyswhut.github.io/lx-music-doc/",
+      "url": "https://github.com/lyswhut/lx-music-mobile",
+      "stars": 20321,
+      "forks": 2321,
+      "language": "TypeScript",
+      "license": "Apache-2.0",
+      "pushedAt": "2026-12-12T06:34:37Z",
+      "archived": false
+    },
+    {
+      "repo": "kaosZL/ZL_Musicos",
+      "name": "ZL_Musicos",
+      "category": "clients",
+      "description": "面向 Android TV、电视盒子、车机的洛雪生态大屏播放器，支持手机扫码掌控和歌单导入。",
+      "tags": [
+        "TypeScript",
+        "Android TV",
+        "播放器",
+        "洛雪"
+      ],
+      "featured": false,
+      "badges": [],
+      "note": "更适合电视和盒子场景，遥控器操作、手机扫码是亮点。",
+      "homepage": "https://kaoszl.github.io/ZL_Musicos/",
+      "url": "https://github.com/kaosZL/ZL_Musicos",
+      "stars": 339,
+      "forks": 27,
+      "language": "TypeScript",
+      "license": "Apache-2.0",
+      "pushedAt": "2026-12-17T01:33:29Z",
+      "archived": false
+    },
+    {
+      "repo": "MiNoMinoaa/PixelPlayerOLX",
+      "name": "PixelPlayerOLX",
+      "category": "clients",
+      "description": "集成洛雪音源脚本的安卓音乐播放器，基于 PixelPlayerOSS 派生，支持本地与在线音乐。",
+      "tags": [
+        "Kotlin",
+        "Android",
+        "播放器",
+        "洛雪"
+      ],
+      "featured": false,
+      "badges": [],
+      "note": "想要一个带在线音乐入口的安卓本地播放器时，可以看看。",
+      "homepage": "https://minominoaa.github.io/PixelPlayerOLX",
+      "url": "https://github.com/MiNoMinoaa/PixelPlayerOLX",
+      "stars": 52,
+      "forks": 3,
+      "language": "Kotlin",
+      "license": "GPL-3.0",
+      "pushedAt": "2026-12-10T14:00:48Z",
+      "archived": false
+    },
+    {
+      "repo": "Hao-Yu-Chen/Mineradio",
+      "name": "Mineradio",
+      "category": "clients",
+      "description": "Windows 与 Android 的沉浸式音乐播放器，二次开发版本加入了洛雪音源集成。",
+      "tags": [
+        "Electron",
+        "Android",
+        "Windows",
+        "播放器",
+        "洛雪"
+      ],
+      "featured": false,
+      "badges": [],
+      "note": "README 写明仅供学习研究；安装包请以作者官方发布页为准。",
+      "homepage": null,
+      "url": "https://github.com/Hao-Yu-Chen/Mineradio",
+      "stars": 16,
+      "forks": 0,
+      "language": "C",
+      "license": "未声明",
+      "pushedAt": "2026-08-04T12:21:49Z",
+      "archived": false
+    },
+    {
+      "repo": "DreamDZL/iMusic",
+      "name": "iMusic",
+      "category": "clients",
+      "description": "原生 iOS 音乐客户端，支持 LX 音源文件/链接导入，并可对接 LX Sync Server。",
+      "tags": [
+        "Swift",
+        "iOS",
+        "播放器",
+        "洛雪"
+      ],
+      "featured": false,
+      "badges": [],
+      "note": "README 标注适配 iOS 27+，使用前按自己的系统版本确认。",
+      "homepage": null,
+      "url": "https://github.com/DreamDZL/iMusic",
+      "stars": 38,
+      "forks": 6,
+      "language": "Swift",
+      "license": "LGPL-3.0",
+      "pushedAt": "2026-12-14T13:42:14Z",
+      "archived": false
+    },
+    {
+      "repo": "lyswhut/lx-music-doc",
+      "name": "lx-music-doc",
+      "category": "docs",
+      "description": "洛雪音乐官方说明文档，包含自定义源脚本的编写、导入，以及移动端与桌面端差异说明。",
+      "tags": [
+        "文档",
+        "自定义源",
+        "洛雪"
+      ],
+      "featured": false,
+      "badges": [
+        "官方"
+      ],
+      "note": "想写自定义源或了解移动端宿主 API 限制，先看这里。",
+      "homepage": "https://lyswhut.github.io/lx-music-doc/",
+      "url": "https://github.com/lyswhut/lx-music-doc",
+      "stars": 29,
+      "forks": 30,
+      "language": "TypeScript",
+      "license": "MIT",
+      "pushedAt": "2026-09-29T14:42:28Z",
+      "archived": false
+    },
+    {
+      "repo": "folltoshe/lx-music-docs",
+      "name": "lx-music-docs",
+      "category": "docs",
+      "description": "社区整理的洛雪音乐文档站点源码，README 已提示停止更新。",
+      "tags": [
+        "文档",
+        "Vue",
+        "已停止更新",
+        "洛雪"
+      ],
+      "featured": false,
+      "badges": [
+        "已停止更新"
+      ],
+      "note": "建议直接看官方文档 lyswhut/lx-music-doc。",
+      "homepage": "https://docs.lxmusic.top",
+      "url": "https://github.com/folltoshe/lx-music-docs",
+      "stars": 177,
+      "forks": 130,
+      "language": "Vue",
+      "license": "未声明",
+      "pushedAt": "2025-12-17T15:59:17Z",
+      "archived": false
+    }
+  ]
+}

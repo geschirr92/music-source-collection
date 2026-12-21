@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>音乐源收藏库 · musicdl × 洛雪音乐</title>
+  <meta name="description" content="围绕 musicdl 与洛雪音乐（LX Music）的 GitHub 项目收藏库，支持分类、标签、搜索与排序。">
+  <meta name="theme-color" content="#f6f4ee">
+  <meta property="og:title" content="音乐源收藏库 · musicdl × 洛雪音乐">
+  <meta property="og:description" content="围绕 musicdl 与洛雪音乐的 GitHub 项目收藏，按用途分类、按标签筛选、按名字搜索。">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+  <script>
+    try {
+      var saved = localStorage.getItem('msc-theme');
+      var theme = saved || (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      document.documentElement.dataset.theme = theme;
+    } catch (e) {}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到内容</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="./" aria-label="音乐源收藏库 首页">
+        <img class="brand-mark" src="assets/favicon.svg" alt="" width="34" height="34">
+        <span class="brand-name">音乐源收藏库</span>
+      </a>
+      <nav class="header-nav" aria-label="站点导航">
+        <a class="nav-link" href="#categories">分类说明</a>
+        <button class="icon-button" id="themeToggle" type="button" aria-label="切换主题" title="切换主题">
+          <svg class="icon icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"></path>
+          </svg>
+        </button>
+        <a class="icon-button" href="https://github.com/geschirr92/music-source-collection" target="_blank" rel="noopener noreferrer" aria-label="打开 GitHub 仓库" title="GitHub 仓库">
+          <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 2C6.48 2 2 6.58 2 12.23c0 4.52 2.87 8.35 6.84 9.7.5.1.68-.22.68-.49 0-.24-.01-1.05-.01-1.9-2.78.62-3.37-1.2-3.37-1.2-.45-1.18-1.1-1.5-1.1-1.5-.9-.63.07-.62.07-.62 1 .07 1.53 1.05 1.53 1.05.89 1.56 2.33 1.11 2.9.85.09-.65.35-1.11.63-1.36-2.22-.26-4.55-1.14-4.55-5.06 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.7 0 0 .84-.28 2.75 1.05a9.3 9.3 0 0 1 5 0c1.9-1.33 2.74-1.05 2.74-1.05.55 1.4.2 2.44.1 2.7.64.72 1.03 1.63 1.03 2.75 0 3.93-2.34 4.8-4.57 5.05.36.32.68.94.68 1.9 0 1.37-.01 2.48-.01 2.82 0 .27.18.59.69.49A10.06 10.06 0 0 0 22 12.23C22 6.58 17.52 2 12 2Z"></path>
+          </svg>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <p class="eyebrow">MUSICDL × LX MUSIC · GITHUB COLLECTION</p>
+      <h1 class="hero-title" id="hero-title">把好用的音乐源，<br><span class="hero-accent">收进一个库。</span></h1>
+      <p class="lead">围绕 musicdl 与洛雪音乐（LX Music）整理的 GitHub 项目收藏。按用途分类、按标签筛选、按名字搜索，点一下就能去仓库看说明。</p>
+      <div class="stats" id="stats" aria-label="收藏统计"></div>
+      <p class="hero-meta" id="heroMeta"></p>
+    </section>
+
+    <section class="wrap controls" id="filters" aria-label="搜索和筛选">
+      <div class="search-row">
+        <div class="search-box">
+          <label class="sr-only" for="searchInput">搜索项目</label>
+          <svg class="icon search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"></circle>
+            <path d="m20 20-4-4"></path>
+          </svg>
+          <input id="searchInput" type="search" placeholder="搜索项目名、作者、简介或标签…" autocomplete="off" spellcheck="false">
+          <button class="clear-search" id="clearSearch" type="button" aria-label="清空搜索" hidden>×</button>
+        </div>
+        <label class="sort-control" for="sortSelect">
+          <span class="sr-only">排序方式</span>
+          <select id="sortSelect">
+            <option value="recommended">推荐排序</option>
+            <option value="stars">星标最多</option>
+            <option value="updated">最近更新</option>
+            <option value="name">名称 A-Z</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="filter-grid">
+        <div class="filter-block">
+          <div class="filter-head"><span class="filter-label">分类</span></div>
+          <div class="chips" id="categoryFilters" role="group" aria-label="按分类筛选"></div>
+        </div>
+        <div class="filter-block">
+          <div class="filter-head">
+            <span class="filter-label">标签 <span class="filter-hint">（可多选，需同时满足）</span></span>
+            <button class="text-button" id="toggleTags" type="button" hidden>展开全部</button>
+          </div>
+          <div class="chips" id="tagFilters" role="group" aria-label="按标签筛选"></div>
+        </div>
+      </div>
+
+      <div class="toolbar">
+        <label class="toggle" for="featuredToggle">
+          <input type="checkbox" id="featuredToggle">
+          <span class="toggle-track" aria-hidden="true"></span>
+          <span>只看精选</span>
+        </label>
+        <span class="result-count" id="resultCount" aria-live="polite"></span>
+        <button class="text-button reset-button" id="resetFilters" type="button" hidden>清除筛选</button>
+      </div>
+    </section>
+
+    <section class="wrap results-section" aria-labelledby="results-title">
+      <div class="section-heading">
+        <h2 id="results-title">收录项目</h2>
+        <p class="section-hint">点击卡片里的标签，也可以直接筛选相同标签。</p>
+      </div>
+      <div class="loading" id="loadingState">正在加载收藏库…</div>
+      <div class="grid" id="grid"></div>
+      <div class="empty" id="emptyState" hidden>
+        <div class="empty-icon" aria-hidden="true">♪</div>
+        <h3>没有匹配的项目</h3>
+        <p>换个关键词，或者清除筛选条件再试试。</p>
+        <button class="btn primary" id="emptyReset" type="button">清除筛选</button>
+      </div>
+    </section>
+
+    <section class="wrap section" id="categories" aria-labelledby="categories-title">
+      <div class="section-heading">
+        <h2 id="categories-title">分类说明</h2>
+        <p class="section-hint">本库按用途分成五类。</p>
+      </div>
+      <div class="legend" id="categoryLegend"></div>
+    </section>
+
+    <section class="wrap section about" aria-labelledby="about-title">
+      <div class="section-heading">
+        <h2 id="about-title">关于这个收藏库</h2>
+      </div>
+      <div class="about-copy">
+        <p>这是一个个人维护的 GitHub 项目收藏库，范围聚焦 <strong>musicdl</strong> 和 <strong>洛雪音乐（LX Music）</strong>。条目按用途分成五类，并用标签标注语言、客户端/服务端类型和主要功能。</p>
+        <p>页面只做索引，不托管音乐文件，也不保证每个项目或音源都能正常使用。使用前请先阅读对应项目的说明和许可证，并遵守各平台的规则。</p>
+        <p>数据保存在 <code>data/repos.json</code>，星标、Fork 和最近更新时间由 GitHub Actions 每周自动刷新。</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div>
+        <p>由 <a href="https://github.com/geschirr92" target="_blank" rel="noopener noreferrer">geschirr92</a> 整理 · <a href="https://github.com/geschirr92/music-source-collection" target="_blank" rel="noopener noreferrer">GitHub 仓库</a></p>
+        <p class="small">数据来自 GitHub API；仅作项目索引，所有项目归各自作者所有。</p>
+      </div>
+      <div class="footer-meta">
+        <span id="footerUpdated"></span>
+        <a href="https://github.com/geschirr92/music-source-collection/blob/main/data/repos.json" target="_blank" rel="noopener noreferrer">查看原始数据</a>
+      </div>
+    </div>
+  </footer>
+
+  <noscript><div class="noscript">本页面需要 JavaScript 才能加载和筛选收藏。也可以直接访问 GitHub 仓库查看 data/repos.json。</div></noscript>
+  <script src="assets/app.js"></script>
+</body>
+</html>
